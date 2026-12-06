@@ -1,0 +1,6 @@
+{
+  "name": "타임 타이머 포모도로",
+  "description": "타임 타이머의 직관적인 붉은 다이얼 감성과 정밀한 포모도로 집중 관리를 결합한 타이머 웹앱",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
